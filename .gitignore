@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.env
+# Terraform (next steps)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+# Certificates / keys
+*.pem
+*.key
+*.crt
